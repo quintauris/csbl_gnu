@@ -35,6 +35,18 @@ find_program(
   NO_DEFAULT_PATH)
 
 find_program(
+  CMAKE_CXX_COMPILER
+  NAMES riscv64-unknown-elf-gcc
+  HINTS ${search_paths} REQUIRED
+  NO_DEFAULT_PATH)
+
+find_program(
+  CMAKE_CXX_COMPILER_LINKER
+  NAMES riscv64-unknown-elf-gcc
+  HINTS ${search_paths} REQUIRED
+  NO_DEFAULT_PATH)
+
+find_program(
   CMAKE_AR
   NAMES riscv64-unknown-elf-gcc-ar
   HINTS ${search_paths} REQUIRED

@@ -51,6 +51,13 @@ set(CMAKE_C_LINK_EXECUTABLE
     <LINK_LIBRARIES>")
 set(CMAKE_EXECUTABLE_SUFFIX_C ".elf")
 
+set(CMAKE_CXX_FLAGS "-march=${arch} -mabi=${abi} -std=c++${CMAKE_C_STANDARD} \
+    -msmall-data-limit=0 -fdata-sections -ffunction-sections")
+set(CMAKE_CXX_LINK_EXECUTABLE
+    "<CMAKE_LINKER> <CMAKE_C_LINK_FLAGS> <LINK_FLAGS> <OBJECTS> -o <TARGET> \
+    <LINK_LIBRARIES>")
+set(CMAKE_EXECUTABLE_SUFFIX_CXX ".elf")
+
 set(CMAKE_ASM_COMPILER_ABI ${CMAKE_C_COMPILER_ABI})
 set(CMAKE_ASM_COMPILER_LINKER_ID ${CMAKE_C_COMPILER_LINKER_ID})
 set(CMAKE_ASM_FLAGS "-march=${arch} -mabi=${abi} -x assembler-with-cpp")
