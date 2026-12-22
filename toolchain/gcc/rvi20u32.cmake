@@ -40,10 +40,10 @@ endif()
 
 set(CMAKE_C_COMPILER_ABI ilp32)
 set(CMAKE_C_COMPILER_LINKER_ID GNU)
-set(rvbl_linker_id ${CMAKE_C_COMPILER_LINKER_ID})
-set(rvbl_linker_nostdlib -nostdlib)
-set(rvbl_elf_copy_parameters "-O" "binary")
-set(rvbl_toolchain_specific_suffix ".gnu")
+set(csbl_linker_id ${CMAKE_C_COMPILER_LINKER_ID})
+set(csbl_linker_nostdlib -nostdlib)
+set(csbl_elf_copy_parameters "-O" "binary")
+set(csbl_toolchain_specific_suffix ".gnu")
 set(CMAKE_C_FLAGS "-march=${arch} -mabi=${abi} -std=c${CMAKE_C_STANDARD} \
     -msmall-data-limit=0 -fdata-sections -ffunction-sections")
 set(CMAKE_C_LINK_EXECUTABLE

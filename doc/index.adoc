@@ -86,7 +86,7 @@ Now that our container is ready:
 ```
 CONTAINER ID   IMAGE                COMMAND       CREATED          STATUS          PORTS     NAMES
 ...
-036c0e133336   rvbl:gnu.gcc         "/bin/bash"   42 seconds ago   Up 42 seconds             rvbl.gnu_gcc
+036c0e133336   csbl:gnu.gcc         "/bin/bash"   42 seconds ago   Up 42 seconds             csbl.gnu_gcc
 ...
 ```
 
